@@ -7,3 +7,5 @@ build/*.pdf
 BRIEF.md
 FOR-LEVI.md
 RESUME.md
+__pycache__/
+*.pyc
